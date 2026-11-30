@@ -1,25 +1,33 @@
 import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
 import './App.css'
 import Button from './components/Button'
 import Image from './components/img1'
+import reactLogo from './assets/reactLogo.png'
+import webDev from './assets/webDev.png'
 
 function App() {
-
+  const [mostraReact, setMostraReact] = useState(true)
+  const [mostraDev, setMostraDev] = useState(true)
 
   return (
     <>
+      <Button>Sono un button</Button>
 
-      <Button >
-        Il primo bottone
-      </Button>
-<Image Imagine1={Image}></Image>
+      {mostraReact && (
+        <Image Imagine1={reactLogo} logoiniziale="Logo React" />
+      )}
+      <button onClick={() => setMostraReact(!mostraReact)}>
+        Sono un button collegato alle immagini
+      </button>
 
-      <Button >
-        Il secondo bottone
-      </Button>
+      {mostraDev && (
+        <Image Imagine1={webDev} logoiniziale="Sviluppatore web" />
+      )}
+      <button onClick={() => setMostraDev(!mostraDev)}>
+        Sono un button collegato alle immagini
+      </button>
+
+      <Button>Sono un nuovo button, sto altrove</Button>
     </>
   )
 }

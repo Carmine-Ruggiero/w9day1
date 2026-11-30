@@ -1,10 +1,15 @@
-import { Component } from "react";
+import { Component } from 'react'
 
-class Image extends Component{
-    render(){
-        return <img src={this.props.Imagine1} alt={this.props.logoiniziale} />
-    
-    }
-    
-} 
-export default Image;
+class Image extends Component {
+  render() {
+    return (
+      <img
+        src={this.props.Imagine1}
+        alt={this.props.logoiniziale}
+        width="256"
+      />
+    )
+  }
+}
+
+export default Image
