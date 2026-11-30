@@ -1,0 +1,9 @@
+.btn-viola {
+  background: #6b2fa0;
+  color: white;
+  border: 1px solid black;
+  border-radius: 10px;
+  font-size: 12px;
+  padding: 1px 6px;
+  cursor: pointer;
+}
